@@ -7,12 +7,12 @@
   "display": {
     "bed_mesh_render_mode": 0,
     "dim_brightness": 30,
-    "dim_sec": 600,
+    "dim_sec": 30,
     "drm_device": "",
     "gcode_render_mode": 0,
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
-    "screensaver_type": 1,
+    "screensaver_type": 2,
     "sleep_sec": 600
   },
   "gcode_viewer": {
@@ -42,15 +42,6 @@
   },
   "print_start_history": {
     "entries": [
-      {
-        "phases": {
-          "5": 81
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794268745,
-        "total": 84,
-        "window": 1
-      },
       {
         "phases": {
           "5": 74
@@ -179,6 +170,16 @@
         "temp_bucket": 1,
         "timestamp": 1795910751,
         "total": 198,
+        "window": 1
+      },
+      {
+        "phases": {
+          "2": 3,
+          "5": 175
+        },
+        "temp_bucket": 1,
+        "timestamp": 1795962887,
+        "total": 196,
         "window": 1
       }
     ]
