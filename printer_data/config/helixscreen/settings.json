@@ -44,62 +44,6 @@
     "entries": [
       {
         "phases": {
-          "5": 42
-        },
-        "temp_bucket": 1,
-        "timestamp": 1784150571,
-        "total": 117
-      },
-      {
-        "phases": {
-          "5": 114
-        },
-        "temp_bucket": 1,
-        "timestamp": 1786568789,
-        "total": 135
-      },
-      {
-        "phases": {
-          "2": 3,
-          "5": 122
-        },
-        "temp_bucket": 1,
-        "timestamp": 1795558162,
-        "total": 158,
-        "window": 1
-      },
-      {
-        "phases": {
-          "2": 2,
-          "5": 174
-        },
-        "temp_bucket": 1,
-        "timestamp": 1795716266,
-        "total": 196,
-        "window": 1
-      },
-      {
-        "phases": {
-          "2": 3,
-          "5": 206
-        },
-        "temp_bucket": 1,
-        "timestamp": 1795898696,
-        "total": 282,
-        "window": 1
-      },
-      {
-        "phases": {
-          "2": 2,
-          "5": 164
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794267152,
-        "total": 185,
-        "window": 1
-      },
-      {
-        "phases": {
           "5": 81
         },
         "temp_bucket": 2,
@@ -179,6 +123,62 @@
         "temp_bucket": 2,
         "timestamp": 1795903317,
         "total": 81,
+        "window": 1
+      },
+      {
+        "phases": {
+          "5": 42
+        },
+        "temp_bucket": 1,
+        "timestamp": 1784150571,
+        "total": 117
+      },
+      {
+        "phases": {
+          "5": 114
+        },
+        "temp_bucket": 1,
+        "timestamp": 1786568789,
+        "total": 135
+      },
+      {
+        "phases": {
+          "2": 3,
+          "5": 122
+        },
+        "temp_bucket": 1,
+        "timestamp": 1795558162,
+        "total": 158,
+        "window": 1
+      },
+      {
+        "phases": {
+          "2": 2,
+          "5": 174
+        },
+        "temp_bucket": 1,
+        "timestamp": 1795716266,
+        "total": 196,
+        "window": 1
+      },
+      {
+        "phases": {
+          "2": 3,
+          "5": 206
+        },
+        "temp_bucket": 1,
+        "timestamp": 1795898696,
+        "total": 282,
+        "window": 1
+      },
+      {
+        "phases": {
+          "2": 2,
+          "5": 171
+        },
+        "temp_bucket": 1,
+        "timestamp": 1795910751,
+        "total": 198,
         "window": 1
       }
     ]
